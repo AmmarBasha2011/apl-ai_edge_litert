@@ -1,0 +1,20 @@
+{
+  "name": "ai_edge_litert",
+  "package": "ai-edge-litert",
+  "version": "1.0.0",
+  "title": "مكتبة ai_edge_litert — مكتبة ai_edge_litert للغة APL للغة APL",
+  "description": "مكتبة ai_edge_litert للغة APL. كلمات عربية للغة APL تلف حزمة ai_edge_litert.",
+  "entry": "ai_edge_litert_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai-edge-litert"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_edge_litert"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_edge_litert"
+}
